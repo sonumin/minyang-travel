@@ -1,5 +1,5 @@
 // 오프라인 캐시: 한 번 열면 네트워크 없이 동작
-const CACHE = 'minyang-v8';
+const CACHE = 'minyang-v9';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.jpg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
