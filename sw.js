@@ -1,5 +1,5 @@
 // 인터넷 되면 항상 최신(네트워크 먼저), 안 되면 저장해 둔 것(오프라인)
-const CACHE = 'minyang-v78';
+const CACHE = 'minyang-v80';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.jpg'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES.map(f => new Request(f, {cache: 'reload'})))).then(() => self.skipWaiting()));
